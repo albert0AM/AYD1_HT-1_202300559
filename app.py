@@ -6,8 +6,8 @@ app = Flask(__name__)
 @app.route("/")
 def home():
     return jsonify({
-        "cancion_favorita": "Apaga la Luz - Jesse Baez",
-        "nombre": "Douglas Alberto Aju Muciac"
+        "almbum_favorito": "Omakase - Alvarito Diaz",
+        "nombre": "Douglas Alberto Aju Mucia"
         
     })
 
